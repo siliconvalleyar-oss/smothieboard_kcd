@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 0)
+  (lib (name "smoothieboard-5driver-eagle-import")(type "KiCad")(uri "${KIPRJMOD}/smoothieboard-5driver-eagle-import.kicad_sym")(options "")(descr ""))
+)

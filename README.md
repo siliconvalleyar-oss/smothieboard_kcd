@@ -1,1 +1,2 @@
-# smothieboard_kcd
+SmoothieBoard
+=============
